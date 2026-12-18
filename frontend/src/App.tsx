@@ -45,6 +45,16 @@ export default function App() {
         <footer className="mx-auto w-full max-w-6xl border-t border-[rgba(148,163,184,0.12)] px-4 py-8 text-center text-xs leading-relaxed text-[var(--color-ink-muted)] sm:px-6">
           Vehiorax · AI vehicle damage detection · Two deep-learning models trained on the CarDD
           research dataset · Real predictions, never faked
+          <br />
+          Built by{' '}
+          <a
+            href="https://amarsai.me"
+            target="_blank"
+            rel="author noopener"
+            className="text-[var(--color-ink)] underline underline-offset-4 hover:opacity-80"
+          >
+            Amareshwar Thuraka
+          </a>
         </footer>
       </div>
     </BrowserRouter>
